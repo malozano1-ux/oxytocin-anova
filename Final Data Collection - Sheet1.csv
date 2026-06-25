@@ -1,0 +1,181 @@
+Participant_ID,Group,Name,Age,Gender,Accept_Task,Alcohol,Music,After_Oxytocin_Level_pg/mL
+1,1,Leira Thorn,27,Female,Yes,Vodka 30 mL,Classical Music,5.07
+2,1,Stefanie Huber,35,Female,Yes,Vodka 30 mL,Classical Music,4.73
+3,1,Angela Dietrich,32,Female,Yes,Vodka 30 mL,Classical Music,4.80
+4,1,Mai Brown,24,Female,Yes,Vodka 30 mL,Classical Music,4.87
+5,1,Kyla Collins,35,Female,Yes,Vodka 30 mL,Classical Music,4.97
+6,1,Illona Carlsen,22,Female,Yes,Vodka 30 mL,Classical Music,4.71
+7,1,Emma Kimura,30,Female,Yes,Vodka 30 mL,Classical Music,5.10
+8,1,Kana Brown,34,Female,Yes,Vodka 30 mL,Classical Music,5.13
+9,1,Audrey Kimura,34,Female,Yes,Vodka 30 mL,Classical Music,4.96
+10,1,Laasya Chatterjee,24,Female,Yes,Vodka 30 mL,Classical Music,4.87
+11,1,Frederique Wilson,24,Female,Yes,Vodka 30 mL,Classical Music,5.02
+12,1,Britt Sorensen,23,Female,Yes,Vodka 30 mL,Classical Music,4.78
+13,1,Dahl Sorensen,33,Female,Yes,Vodka 30 mL,Classical Music,5.07
+14,1,Ava McCarthy,26,Female,Yes,Vodka 30 mL,Classical Music,4.83
+15,1,Kristjana Blomgren,24,Female,Yes,Vodka 30 mL,Classical Music,4.83
+16,2,Mark Sato,27,Male,Yes,Vodka 30 mL,Classical Music,1.45
+17,2,Dr Anton Meier,31,Male,Yes,Vodka 30 mL,Classical Music,1.59
+18,2,Ryutaro Nakano,31,Male,Yes,Vodka 30 mL,Classical Music,1.56
+19,2,Raum Blomgren,33,Male,Yes,Vodka 30 mL,Classical Music,1.41
+20,2,Sean Murphy,33,Male,Yes,Vodka 30 mL,Classical Music,1.58
+21,2,Dr Manuel Duval,34,Male,Yes,Vodka 30 mL,Classical Music,1.45
+22,2,Yannick Leger,24,Male,Yes,Vodka 30 mL,Classical Music,1.40
+23,2,Jack Collins,23,Male,Yes,Vodka 30 mL,Classical Music,1.45
+24,2,Nathan Wilson,25,Male,Yes,Vodka 30 mL,Classical Music,1.58
+25,2,Dr Ajay Ramanujan,29,Male,Yes,Vodka 30 mL,Classical Music,1.45
+26,2,Cameron Brown,29,Male,Yes,Vodka 30 mL,Classical Music,1.56
+27,2,Reinhardt Pfeiffer,33,Male,Yes,Vodka 30 mL,Classical Music,1.44
+28,2,Husaam Chatterjee,22,Male,Yes,Vodka 30 mL,Classical Music,1.44
+29,2,Axel Eklund,23,Male,Yes,Vodka 30 mL,Classical Music,1.48
+30,2,Archibald Mitchell,26,Male,Yes,Vodka 30 mL,Classical Music,1.58
+31,3,Mary Hall,25,Female,Yes,Vodka 30 mL,Dance Music,5.19
+32,3,Elie Sato,22,Female,Yes,Vodka 30 mL,Dance Music,4.85
+33,3,Megan Morris,21,Female,Yes,Vodka 30 mL,Dance Music,4.61
+34,3,Halle Carlsen,21,Female,Yes,Vodka 30 mL,Dance Music,4.90
+35,3,Berit Bager,21,Female,Yes,Vodka 30 mL,Dance Music,4.66
+36,3,Rajani Agarwal,23,Female,Yes,Vodka 30 mL,Dance Music,5.07
+37,3,Summer Hall,30,Female,Yes,Vodka 30 mL,Dance Music,5.04
+38,3,Katja Maier,33,Female,Yes,Vodka 30 mL,Dance Music,4.72
+39,3,Satomi Shibata ,31,Female,Yes,Vodka 30 mL,Dance Music,4.44
+40,3,Kristjana Blomgren,30,Female,Yes,Vodka 30 mL,Dance Music,4.81
+41,3,Amelie Ahmad,34,Female,Yes,Vodka 30 mL,Dance Music,4.83
+42,3,Johanna Bager,25,Female,Yes,Vodka 30 mL,Dance Music,4.98
+43,3,Aiko Yamakazi,26,Female,Yes,Vodka 30 mL,Dance Music,5.14
+44,3,Maryline Tessier,27,Female,Yes,Vodka 30 mL,Dance Music,4.79
+45,3,Hanne Sorenson,21,Female,Yes,Vodka 30 mL,Dance Music,5.22
+46,4,Peter Morris,21,Male,Yes,Vodka 30 mL,Dance Music,1.65
+47,4,Tyr Olsen,30,Male,Yes,Vodka 30 mL,Dance Music,1.65
+48,4,Manfred Wagner,34,Male,Yes,Vodka 30 mL,Dance Music,1.46
+49,4,Aimon Connolly,30,Male,Yes,Vodka 30 mL,Dance Music,1.31
+50,4,Nils Wolff,30,Male,Yes,Vodka 30 mL,Dance Music,1.58
+51,4,Andrew Kimura,23,Male,Yes,Vodka 30 mL,Dance Music,1.40
+52,4,Gabriel Paris,29,Male,Yes,Vodka 30 mL,Dance Music,1.54
+53,4,Layak Chandra,32,Male,Yes,Vodka 30 mL,Dance Music,1.44
+54,4,Pahal Chunduri,29,Male,Yes,Vodka 30 mL,Dance Music,1.43
+55,4,Alun Bell,21,Male,Yes,Vodka 30 mL,Dance Music,1.42
+56,4,Ansel Gagnon,31,Male,Yes,Vodka 30 mL,Dance Music,1.65
+57,4,Gaetan Blomgren,35,Male,Yes,Vodka 30 mL,Dance Music,1.53
+58,4,Grancois Page,27,Male,Yes,Vodka 30 mL,Dance Music,1.33
+59,4,Adam Brown,22,Male,Yes,Vodka 30 mL,Dance Music,1.44
+60,4,Naadir Mehta,29,Male,Yes,Vodka 30 mL,Dance Music,1.59
+61,5,Electra Sorensen,23,Female,Yes,Beer,Classical Music,4.92
+62,5,Elise Morris,21,Female,Yes,Beer,Classical Music,4.62
+63,5,Kari Thorn,21,Female,Yes,Beer,Classical Music,4.46
+64,5,Felice Laha,35,Female,Yes,Beer,Classical Music,4.88
+65,5,Katie Jones,24,Female,Yes,Beer,Classical Music,5.08
+66,5,Carina Iyer,28,Female,Yes,Beer,Classical Music,5.11
+67,5,Malena Solberg,21,Female,Yes,Beer,Classical Music,5.01
+68,5,Jade Karmarkar,27,Female,Yes,Beer,Classical Music,4.55
+69,5,Klara Ibsen,32,Female,Yes,Beer,Classical Music,5.16
+70,5,Mirai Bahadur,35,Female,Yes,Beer,Classical Music,5.01
+71,5,Mirai Banerjee,25,Female,Yes,Beer,Classical Music,5.08
+72,5,Hayley Muir,30,Female,Yes,Beer,Classical Music,4.96
+73,5,Rosalie Dhirwan,27,Female,Yes,Beer,Classical Music,5.05
+74,5,Anika Carlsen,21,Female,Yes,Beer,Classical Music,4.40
+75,5,Tahlia Zaman,27,Female,Yes,Beer,Classical Music,4.74
+76,6,Dheer Chandra,23,Male,Yes,Beer,Classical Music,1.47
+77,6,Olson Jensen,34,Male,Yes,Beer,Classical Music,1.48
+78,6,Madan Tiwari,32,Male,Yes,Beer,Classical Music,1.44
+79,6,Jorn Solberg,24,Male,Yes,Beer,Classical Music,1.41
+80,6,Ulf Schmidt,32,Male,Yes,Beer,Classical Music,1.58
+81,6,Yorick Sorensen,21,Male,Yes,Beer,Classical Music,1.44
+82,6,Francois Mishra,24,Male,Yes,Beer,Classical Music,1.43
+83,6,Lahar Maharaj,34,Male,Yes,Beer,Classical Music,1.32
+84,6,Tobias Carlsen,32,Male,Yes,Beer,Classical Music,1.47
+85,6,Aimon Wilson,23,Male,Yes,Beer,Classical Music,1.56
+86,6,Aidan Morris,31,Male,Yes,Beer,Classical Music,1.52
+87,6,Junto Fujihara,33,Male,Yes,Beer,Classical Music,1.43
+88,6,Ross Edwards,32,Male,Yes,Beer,Classical Music,1.59
+89,6,Benjamin Suzuki,24,Male,Yes,Beer,Classical Music,1.43
+90,6,Julian Eklund,29,Male,Yes,Beer,Classical Music,1.61
+91,7,Kaya Carlsen,28,Female,Yes,Beer,Dance Music,5.07
+92,7,Tineka Sorensen,31,Female,Yes,Beer,Dance Music,5.13
+93,7,Anamica Price,31,Female,Yes,Beer,Dance Music,5.10
+94,7,Pantea Solberg,25,Female,Yes,Beer,Dance Music,4.86
+95,7,Julia Blomgren,24,Female,Yes,Beer,Dance Music,5.07
+96,7,Freya Sorensen,25,Female,Yes,Beer,Dance Music,4.85
+97,7,Fay Brown,25,Female,Yes,Beer,Dance Music,5.05
+98,7,Chloe Sato,21,Female,Yes,Beer,Dance Music,5.35
+99,7,Ramya Babu,28,Female,Yes,Beer,Dance Music,4.66
+100,7,Charlotte Singh,30,Female,Yes,Beer,Dance Music,4.97
+101,7,Adelie Burke,29,Female,Yes,Beer,Dance Music,4.62
+102,7,Melissa Kimura,28,Female,Yes,Beer,Dance Music,5.29
+103,7,Jacqueline Morris,22,Female,Yes,Beer,Dance Music,4.88
+104,7,Juliette Kimura,23,Female,Yes,Beer,Dance Music,5.05
+105,7,Frederique Bager,21,Female,Yes,Beer,Dance Music,4.77
+106,8,Gabriel Dupont,29,Male,Yes,Beer,Dance Music,1.47
+107,8,Harry Edwards,30,Male,Yes,Beer,Dance Music,1.36
+108,8,Yorick Svendsen,23,Male,Yes,Beer,Dance Music,1.40
+109,8,Valdemar Eklund,26,Male,Yes,Beer,Dance Music,1.43
+110,8,Raphael Sorensen,23,Male,Yes,Beer,Dance Music,1.49
+111,8,Lahar Anand,23,Male,Yes,Beer,Dance Music,1.43
+112,8,Toshan Babu,28,Male,Yes,Beer,Dance Music,1.44
+113,8,Henri Hall,28,Male,Yes,Beer,Dance Music,1.44
+114,8,Jules David,30,Male,Yes,Beer,Dance Music,1.47
+115,8,Marshall Connolly,26,Male,Yes,Beer,Dance Music,1.59
+116,8,Gaetan Collins,28,Male,Yes,Beer,Dance Music,1.44
+117,8,Randy Kelly,24,Male,Yes,Beer,Dance Music,1.50
+118,8,Juhani Solberg,25,Male,Yes,Beer,Dance Music,1.46
+119,8,Hunter Wilson,24,Male,Yes,Beer,Dance Music,1.51
+120,8,Philipp Solberg,25,Male,Yes,Beer,Dance Music,1.64
+121,9,Beatrice Saha,23,Female,Yes,Water,Classical Music,4.90
+122,9,Lynnea Sorensen,28,Female,Yes,Water,Classical Music,5.14
+123,9,Carla Munro,29,Female,Yes,Water,Classical Music,5.08
+124,9,Delphine Leger,23,Female,Yes,Water,Classical Music,4.53
+125,9,Julia Morris,23,Female,Yes,Water,Classical Music,4.92
+126,9,Dr Sabina Walther,30,Female,Yes,Water,Classical Music,5.17
+127,9,Lila Regan,31,Female,Yes,Water,Classical Music,4.63
+128,9,Emma Carlsen,22,Female,Yes,Water,Classical Music,4.58
+129,9,Kristiane Brunner,30,Female,Yes,Water,Classical Music,5.46
+130,9,Dr Vanessa Carlsen,30,Female,Yes,Water,Classical Music,5.00
+131,9,Isabelle Varma,28,Female,Yes,Water,Classical Music,5.10
+132,9,Theresa Sorensen,27,Female,Yes,Water,Classical Music,4.85
+133,9,Adhira Mangal,32,Female,Yes,Water,Classical Music,4.89
+134,9,Naina Ganaka,33,Female,Yes,Water,Classical Music,5.00
+135,9,Haruka Morris,23,Female,Yes,Water,Classical Music,5.07
+136,10,Andrew Jones,27,Male,Yes,Water,Classical Music,1.45
+137,10,Edgar Jones,28,Male,Yes,Water,Classical Music,1.52
+138,10,Dietmar Bachmann,27,Male,Yes,Water,Classical Music,1.59
+139,10,Blade Brown,23,Male,Yes,Water,Classical Music,1.38
+140,10,Justin Page,29,Male,Yes,Water,Classical Music,1.66
+141,10,Dr Randall Moore,31,Male,Yes,Water,Classical Music,1.57
+142,10,Souta Suzuki,31,Male,Yes,Water,Classical Music,1.59
+143,10,Paavan Ahmad,30,Male,Yes,Water,Classical Music,1.49
+144,10,Nico Thorn,28,Male,Yes,Water,Classical Music,1.54
+145,10,Antony Marshall,27,Male,Yes,Water,Classical Music,1.40
+146,10,Ravi Agarwal,27,Male,Yes,Water,Classical Music,1.33
+147,10,Hamid Carre,27,Male,Yes,Water,Classical Music,1.52
+148,10,Ronan Collins,27,Male,Yes,Water,Classical Music,1.37
+149,10,Jakob Bager,33,Male,Yes,Water,Classical Music,1.49
+150,10,Baldev Abbasi,33,Male,Yes,Water,Classical Music,1.62
+151,11,Rachel Sato,31,Female,Yes,Water,Dance Music,4.94
+152,11,Chantel Dumas,29,Female,Yes,Water,Dance Music,4.79
+153,11,Brigitte Mehta,26,Female,Yes,Water,Dance Music,4.96
+154,11,Felice Carlsen,26,Female,Yes,Water,Dance Music,4.91
+155,11,Gabrielle Carlsen,24,Female,Yes,Water,Dance Music,5.02
+156,11,Selina Blomgren,34,Female,Yes,Water,Dance Music,4.40
+157,11,Lena Solberg,22,Female,Yes,Water,Dance Music,4.89
+158,11,Halle Carlsen,21,Female,Yes,Water,Dance Music,4.94
+159,11,Ashley Morris,22,Female,Yes,Water,Dance Music,5.12
+160,11,Anastasia Sorensen,24,Female,Yes,Water,Dance Music,4.67
+161,11,Karlene Kimura,23,Female,Yes,Water,Dance Music,4.91
+162,11,Malena Solberg,26,Female,Yes,Water,Dance Music,4.66
+163,11,Gerda Eklund,23,Female,Yes,Water,Dance Music,4.90
+164,11,Emma Roche,31,Female,Yes,Water,Dance Music,4.62
+165,11,Rina Karmarkar,31,Female,Yes,Water,Dance Music,5.00
+166,12,Anund Eklund,30,Male,Yes,Water,Dance Music,1.57
+167,12,Rajan Maharaj,30,Male,Yes,Water,Dance Music,1.48
+168,12,Etienne McCarthy,26,Male,Yes,Water,Dance Music,1.48
+169,12,Yash Abbasi,25,Male,Yes,Water,Dance Music,1.68
+170,12,Alexandre Petit,25,Male,Yes,Water,Dance Music,1.54
+171,12,Louis Suzuki,24,Male,Yes,Water,Dance Music,1.53
+172,12,Zachary Wilson,32,Male,Yes,Water,Dance Music,1.37
+173,12,Felix Blomgren,22,Male,Yes,Water,Dance Music,1.38
+174,12,Nils Sorensen,22,Male,Yes,Water,Dance Music,1.48
+175,12,Satoshi Shimada,24,Male,Yes,Water,Dance Music,1.37
+176,12,Gunnar Svendsen,23,Male,Yes,Water,Dance Music,1.50
+177,12,Takumi Regan,25,Male,Yes,Water,Dance Music,1.34
+178,12,Donar Lund,23,Male,Yes,Water,Dance Music,1.53
+179,12,Robert Murphy,30,Male,Yes,Water,Dance Music,1.61
+180,12,Anand Bose,31,Male,Yes,Water,Dance Music,1.53

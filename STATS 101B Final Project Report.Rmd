@@ -1,0 +1,210 @@
+---
+title: "The Effect of Alcohol Type, Music Genre, and Gender on Blood Oxytocin Levels"
+author: "Manuela Lozano, Jayanth Enugula, Kaitlyn Nguyen, Atharv Panditrao"
+date: "`r Sys.Date()`"
+output: 
+  pdf_document:
+    toc: true
+    number_sections: true
+    latex_engine: xelatex
+---
+
+\newpage
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse)
+library(car)
+library(emmeans)
+library(ggplot2)
+library(effectsize)
+library(dplyr)
+library(colorspace)
+```
+
+# Importing Data
+
+## Data
+
+```{r}
+data <- read.csv("~/Documents/UCLA/YEAR 3/spring 2025/stats 101b/Final Project/Final Data Collection - Sheet1.csv")
+
+# Clean and standardize
+data <- data %>%
+  rename(Oxytocin = `After_Oxytocin_Level_pg.mL`) %>%
+  mutate(
+    Alcohol = str_extract(Alcohol, "Water|Beer|Vodka"),
+    Music = str_extract(Music, "Classical|Dance"),
+    Gender = factor(Gender),
+    Alcohol = factor(Alcohol, levels = c("Water", "Beer", "Vodka")),
+    Music = factor(Music, levels = c("Classical", "Dance"))
+  )
+
+# Create the factor combination column
+data$factor_group <- interaction(data$Alcohol, data$Music, data$Gender)
+```
+
+
+# Descriptive Analysis
+
+## Summary Statistics
+
+```{r}
+summary_stats <- data %>%
+  group_by(Alcohol, Music, Gender) %>%
+  summarise(
+    Mean = mean(Oxytocin, na.rm = TRUE),
+    SD = sd(Oxytocin, na.rm = TRUE),
+    N = n(),
+    .groups = "drop"  # drop grouping after summarization
+  )
+summary_stats
+```
+
+
+## Diagnostic Plots
+
+```{r}
+model <- aov(Oxytocin ~ Alcohol * Music * Gender, data = data)
+data$residuals <- residuals(model)
+data$fitted <- fitted(model)
+
+data$Group <- interaction(data$Alcohol, data$Music, data$Gender)
+
+# Residuals vs Fitted Plot
+ggplot(data, aes(x = fitted, y = residuals, color = Group)) +
+  geom_jitter(width = 0.05, height = 0, size = 2, alpha = 0.7) +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "gray30") +
+  labs(
+    title = "Residuals vs Fitted by Alcohol × Music × Gender Group",
+    x = "Fitted Values",
+    y = "Residuals",
+    color = "Group"
+  ) +
+  theme_minimal() +
+  theme(legend.position = "right")
+
+# QQ Plot
+ggplot(data, aes(sample = residuals)) +
+  stat_qq() +
+  stat_qq_line() +
+  labs(
+    title = "QQ Plot of Residuals",
+    x = "Theoretical Quantiles",
+    y = "Sample Quantiles"
+  ) +
+  theme_minimal()
+
+# Residuals vs Factor Levels
+ggplot(data, aes(x = interaction(Alcohol, Music, Gender), y = residuals, fill = interaction(Alcohol, Music, Gender))) +
+  geom_boxplot(outlier.shape = 16, outlier.size = 2, color = "gray30") +
+  scale_fill_manual(values = rainbow_hcl(length(unique(interaction(data$Alcohol, data$Music, data$Gender))), 
+                                         c = 50, l = 70)) +  # Lower chroma, higher lightness = muted
+  labs(title = "Residuals vs Factor Levels", x = "Alcohol × Music × Gender", y = "Residuals") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1),
+        legend.position = "none")
+```
+
+# Box Plots
+
+## Main Effect Box Plots
+
+```{r}
+# Boxplot by Alcohol
+ggplot(data, aes(x = Alcohol, y = Oxytocin, fill = Alcohol)) +
+  geom_boxplot() +
+  scale_fill_manual(values = c("Water" = "lightpink", "Beer" = "orange", "Vodka" = "gold")) +
+  labs(title = "Oxytocin by Alcohol Type", y = "Oxytocin Level (pg/mL)") +
+  theme_minimal()
+
+# Boxplot by Music
+ggplot(data, aes(x = Music, y = Oxytocin, fill = Music)) +
+  geom_boxplot() +
+  scale_fill_manual(values = c("Classical" = "lightgreen", "Dance" = "lightyellow")) +
+  labs(title = "Oxytocin by Music Genre", y = "Oxytocin Level (pg/mL)") +
+  theme_minimal()
+
+# Boxplot by Gender
+ggplot(data, aes(x = Gender, y = Oxytocin, fill = Gender)) +
+  geom_boxplot() +
+  scale_fill_manual(values = c("Female" = "violet", "Male" = "lightblue")) +
+  labs(title = "Oxytocin by Gender", y = "Oxytocin Level (pg/mL)") +
+  theme_minimal()
+```
+
+## Side by Side Box Plots
+
+```{r}
+# Three-way interaction: Alcohol × Gender × Music
+ggplot(data, aes(x = Alcohol, y = Oxytocin, fill = Gender)) +
+  geom_boxplot(outlier.shape = 16, outlier.size = 2, 
+               position = position_dodge(width = 0.75), color = "gray30") +
+  facet_wrap(~Music) +
+  scale_fill_manual(values = c("Female" = "violet", "Male" = "lightblue")) +
+  labs(
+    title = "Oxytocin by Alcohol × Gender × Music",
+    x = "Alcohol Type",
+    y = "Oxytocin Level (pg/mL)",
+    fill = "Gender"
+  ) +
+  theme_minimal()
+```
+
+
+# Interaction Plots
+
+```{r}
+# Create summary data frame for interaction means and SE
+interaction_data <- data %>%
+  group_by(Alcohol, Music, Gender) %>%
+  summarise(
+    mean_oxytocin = mean(Oxytocin, na.rm = TRUE),
+    se = sd(Oxytocin, na.rm = TRUE) / sqrt(n()),
+    .groups = "drop"
+  )
+
+# Plot interaction: Alcohol × Music × Gender (faceted by Music)
+ggplot(interaction_data, aes(x = Alcohol, y = mean_oxytocin, color = Gender, group = Gender)) +
+  geom_line(linewidth = 1.2) +
+  geom_point(size = 3) +
+  geom_errorbar(aes(ymin = mean_oxytocin - se, ymax = mean_oxytocin + se), width = 0.2) +
+  facet_wrap(~Music) +
+  labs(
+    title = "Interaction Plot: Alcohol × Gender Faceted by Music",
+    x = "Alcohol Type",
+    y = "Mean Oxytocin Level",
+    color = "Gender"
+  ) +
+  theme_minimal() +
+  scale_color_manual(values = c("violet", "lightblue")) +
+  theme(strip.text = element_text(size = 12, face = "bold"))
+```
+
+# Three-Way ANOVA
+
+## Model in R
+
+```{r}
+model <- aov(Oxytocin ~ Alcohol * Music * Gender, data = data)
+summary(model)
+summary.lm(model)
+```
+
+## Effect Size
+
+```{r}
+eta_squared(model)
+```
+
+# Post Hoc Analysis 
+
+## Tukey
+
+```{r tukey-hsd-analysis, warning=FALSE, message=FALSE}
+# Perform Tukey HSD test
+tukey_result <- TukeyHSD(model)
+# Plot the result — no "main" argument to avoid error
+plot(tukey_result, las = 1, col = "steelblue", cex.axis = 0.8)
+```
+
